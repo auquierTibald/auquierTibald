@@ -11,7 +11,7 @@ Développeur web passionné avec un intérêt pour le développement bas niveau.
 <div align="center">
   
 ### Liens
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/tibald-auquier-9883323aa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tibald-auquier-9883323aa)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23F26522?style=for-the-badge&logo=github&logoColor=white)](https://tibald.auquier.com)
 
 ---
