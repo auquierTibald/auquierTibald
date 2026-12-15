@@ -1,16 +1,64 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**auquierTibald/auquierTibald** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Bonjour ! Je suis Tibald Auquier
 
-Here are some ideas to get you started:
+> Développeur Web | Programmation Bas Niveau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Développeur web passionné avec un intérêt pour le développement bas niveau. J'écris du code qui va de PHP/JavaScript sur le web jusqu'au C pour le rendu graphique 3D.
+
+---
+
+<div align="center">
+  
+### Liens
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/tibald-auquier-9883323aa)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23F26522?style=for-the-badge&logo=github&logoColor=white)](https://tibald.auquier.com)
+
+---
+
+### Technologies
+
+<div style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
+
+**Développement Web** <br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=fff)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=fff)
+
+**Programmation Système** <br>
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=fff)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=fff)
+![Rust](https://img.shields.io/badge/Rust-F26522?style=flat-square&logo=rust&logoColor=000)
+
+**Outils et Systèmes** <br>
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=fff)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000)
+![Make](https://img.shields.io/badge/GNU%20Make-2F363D?style=flat-square&logo=make&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-2F363D?style=flat-square&logo=cmake&logoColor=white)
+
+</div>
+
+---
+
+### Projets
+
+**[Rasterlib](https://github.com/auquierTibald/rasterlib)**  
+Bibliothèque graphique de rendu 3D écrite en C, sans moteur existant. Implémentation pure en C.  
+> **C** | **Rendu 3D**
+
+**[TaskMan](https://tibald.auquier.com/taskman)**  
+Site de gestion de projets développé en PHP et MySQL.  
+> **PHP** | **MySQL**
+
+---
+
+### À propos
+
+Je programme depuis toujours, pour mes études comme pour le plaisir. Je travaille aussi bien sur le web que sur des couches plus basses : sockets, threads, systèmes Linux. Mes projets personnels me servent à aller au fond des choses, comme écrire un moteur de rendu 3D en C.
+
+**Basé à Sète, France**
+
+</div>
