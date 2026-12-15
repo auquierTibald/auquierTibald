@@ -46,7 +46,7 @@ Développeur web passionné avec un intérêt pour le développement bas niveau.
 ### Projets
 
 **[Rasterlib](https://github.com/auquierTibald/rasterlib)**  
-Bibliothèque graphique de rendu 3D écrite en C, sans moteur existant. Implémentation pure en C.  
+Librairie de 3D software rendering multi-threadée cross-platform. Implémentation en pur C, sans dépendances.  
 > **C** | **Rendu 3D**
 
 **[TaskMan](https://tibald.auquier.com/taskman)**  
