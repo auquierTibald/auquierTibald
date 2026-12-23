@@ -4,7 +4,7 @@
 
 > Développeur Web | Programmation Bas Niveau
 
-Développeur web passionné avec un intérêt pour le développement bas niveau. J'écris du code qui va de PHP/JavaScript sur le web jusqu'au C pour le rendu graphique 3D.
+Développeur web passionné avec un intérêt pour le développement bas niveau. J'écris du code qui va de PHP/JavaScript sur le web jusqu'au C / Rust pour les outils et logiciels plus complexes.
 
 ---
 
@@ -13,6 +13,7 @@ Développeur web passionné avec un intérêt pour le développement bas niveau.
 ### Liens
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tibald-auquier-9883323aa)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23F26522?style=for-the-badge&logo=github&logoColor=white)](https://tibald.auquier.com)
+[![CV](https://img.shields.io/badge/CV-2F363D?style=for-the-badge)](https://tibald.auquier.com/img/CV.pdf)
 
 ---
 
@@ -24,6 +25,7 @@ Développeur web passionné avec un intérêt pour le développement bas niveau.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![NodeJS](https://img.shields.io/badge/NodeJS-01FF07?style=flat-square&logo=nodedotjs&logoColor=fff)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=fff)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=fff)
 
@@ -50,14 +52,14 @@ Librairie de 3D software rendering multi-threadée cross-platform. Implémentati
 > **C** | **Rendu 3D**
 
 **[TaskMan](https://tibald.auquier.com/taskman)**  
-Site de gestion de projets développé en PHP et MySQL.  
+Site de todo-list développé en PHP et MySQL.  
 > **PHP** | **MySQL**
 
 ---
 
 ### À propos
 
-Je programme depuis toujours, pour mes études comme pour le plaisir. Je travaille aussi bien sur le web que sur des couches plus basses : sockets, threads, systèmes Linux. Mes projets personnels me servent à aller au fond des choses, comme écrire un moteur de rendu 3D en C.
+Je programme depuis toujours, pour mes études comme pour le plaisir. Je travaille aussi bien sur le web que sur des couches plus basses : sockets, threads, architecture réseau, systèmes Linux, optimisation et accélération hardware. Mes projets personnels me servent à approfondir ma maîtrise du développement d'applications, mais aussi a découvrir de nouveaux concepts et rester a la veille des nouvelles technologies : IA, nouveaux outils / logiciels, langages / runtimes, frameworks, etc ... 
 
 **Basé à Sète, France**
 
